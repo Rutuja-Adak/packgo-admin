@@ -1,0 +1,609 @@
+
+.admin-destinations-page {
+  padding: 35px 5%;
+  min-height: 100vh;
+  background: #f8f9f7;
+}
+
+.admin-destinations-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.admin-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #426b57;
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.admin-back-link:hover {
+  color: #174c35;
+}
+
+.admin-label {
+  display: block;
+  color: #64836e;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+.admin-destinations-header h1 {
+  color: #20382b;
+  font-size: 32px;
+  margin: 0 0 8px;
+}
+
+.admin-destinations-header p {
+  color: #7a847d;
+  font-size: 14px;
+  margin: 0;
+}
+
+.admin-destination-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.admin-refresh-btn,
+.admin-add-destination-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.admin-refresh-btn {
+  background: white;
+  color: #355b43;
+  border: 1px solid #dce5dd;
+}
+
+.admin-refresh-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.admin-add-destination-btn {
+  background: #245b3e;
+  color: white;
+}
+
+.admin-add-destination-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.admin-destination-count {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: fit-content;
+  min-width: 210px;
+  padding: 18px 22px;
+  background: white;
+  border: 1px solid #e8ece8;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.admin-destination-count > svg {
+  color: #3e7752;
+}
+
+.admin-destination-count h3 {
+  color: #20382b;
+  font-size: 24px;
+  margin: 0 0 3px;
+}
+
+.admin-destination-count p {
+  color: #818b83;
+  font-size: 12px;
+  margin: 0;
+}
+
+.admin-destinations-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  background: white;
+  border: 1px solid #e8ece8;
+  border-radius: 13px;
+}
+
+.admin-destinations-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 850px;
+}
+
+.admin-destinations-table th {
+  padding: 17px 20px;
+  text-align: left;
+  color: #758078;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background: #f7f9f6;
+  border-bottom: 1px solid #e9eee9;
+}
+
+.admin-destinations-table td {
+  padding: 15px 20px;
+  color: #56635a;
+  font-size: 13px;
+  border-bottom: 1px solid #edf0ed;
+}
+
+.admin-destinations-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.admin-destinations-table tbody tr:hover {
+  background: #fafcf9;
+}
+
+.admin-destination-name {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 220px;
+}
+
+.admin-destination-name img,
+.admin-destination-placeholder {
+  width: 52px;
+  height: 45px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.admin-destination-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #edf3ed;
+  color: #52745a;
+}
+
+.admin-destination-name strong {
+  display: block;
+  color: #263c2d;
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.admin-destination-name small {
+  display: block;
+  color: #929b94;
+  font-size: 11px;
+}
+
+.admin-message,
+.admin-error {
+  padding: 30px;
+  text-align: center;
+  background: white;
+  border-radius: 12px;
+  color: #68756b;
+}
+
+.admin-error {
+  color: #bd3d3d;
+}
+
+@media (max-width: 768px) {
+  .admin-destinations-page {
+    padding: 100px 5% 40px;
+  }
+
+  .admin-destinations-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .admin-destinations-header h1 {
+    font-size: 26px;
+  }
+
+  .admin-destination-header-actions {
+    width: 100%;
+  }
+
+  .admin-destination-header-actions button {
+    flex: 1;
+  }
+}
+
+@media (max-width: 450px) {
+  .admin-destination-header-actions {
+    flex-direction: column;
+  }
+
+  .admin-destination-header-actions button {
+    width: 100%;
+  }
+}
+
+/* Destination Toolbar */
+.admin-destination-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.admin-destination-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 320px;
+  padding: 12px 15px;
+  background: white;
+  border: 1px solid #e5ebe6;
+  border-radius: 9px;
+  color: #64836e;
+}
+
+.admin-destination-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 13px;
+  color: #263c2d;
+}
+
+/* Success / Error Message */
+.admin-form-message {
+  padding: 13px 16px;
+  margin-bottom: 20px;
+  background: #edf7ef;
+  color: #28633d;
+  border: 1px solid #d5ead9;
+  border-radius: 9px;
+  font-size: 14px;
+}
+
+/* Modal Background */
+.admin-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+  background: rgba(18, 35, 25, 0.55);
+  backdrop-filter: blur(4px);
+}
+
+/* Modal */
+.admin-destination-modal {
+  width: 100%;
+  max-width: 760px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #ffffff;
+  border-radius: 17px;
+  padding: 30px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.18);
+}
+
+.admin-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  padding-bottom: 22px;
+  margin-bottom: 23px;
+  border-bottom: 1px solid #edf0ed;
+}
+
+.admin-modal-header h2 {
+  color: #20382b;
+  font-size: 25px;
+  margin: 0 0 7px;
+}
+
+.admin-modal-header p {
+  color: #858e87;
+  font-size: 13px;
+  margin: 0;
+}
+
+.admin-modal-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 8px;
+  background: #f2f5f2;
+  color: #405b48;
+  cursor: pointer;
+}
+
+.admin-modal-close:hover {
+  background: #e5eee6;
+}
+
+.admin-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.admin-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 19px;
+}
+
+.admin-form-group label {
+  color: #354c3b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.admin-form-group input,
+.admin-form-group select,
+.admin-form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 13px;
+  border: 1px solid #dfe7e0;
+  border-radius: 8px;
+  outline: none;
+  background: #ffffff;
+  color: #293c30;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.admin-form-group input:focus,
+.admin-form-group select:focus,
+.admin-form-group textarea:focus {
+  border-color: #568466;
+  box-shadow: 0 0 0 3px rgba(86, 132, 102, 0.10);
+}
+
+.admin-form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.admin-form-group small {
+  color: #8a958d;
+  font-size: 11px;
+}
+
+/* Image Upload */
+.admin-image-upload {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 17px;
+  border: 1px dashed #a9bdae;
+  border-radius: 9px;
+  background: #f8faf8;
+  color: #426b50;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.admin-image-upload:hover {
+  background: #eff6f0;
+  border-color: #568466;
+}
+
+/* Checkboxes */
+.admin-form-checkboxes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 10px 0 22px;
+}
+
+.admin-form-checkboxes label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #4c5d50;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.admin-form-checkboxes input {
+  width: 16px;
+  height: 16px;
+  accent-color: #28613f;
+  cursor: pointer;
+}
+
+/* Modal Buttons */
+.admin-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid #edf0ed;
+}
+
+.admin-cancel-btn,
+.admin-save-btn {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-cancel-btn {
+  background: #f0f3f0;
+  color: #536257;
+}
+
+.admin-save-btn {
+  background: #245b3e;
+  color: white;
+}
+
+.admin-save-btn:hover {
+  background: #17452e;
+}
+
+.admin-cancel-btn:disabled,
+.admin-save-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Responsive */
+@media (max-width: 650px) {
+  .admin-destination-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .admin-destination-search {
+    width: auto;
+  }
+
+  .admin-destination-modal {
+    padding: 20px;
+  }
+
+  .admin-form-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .admin-form-checkboxes {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .admin-modal-actions {
+    flex-direction: column-reverse;
+  }
+
+  .admin-modal-actions button {
+    width: 100%;
+  }
+}
+/* Edit and Delete action buttons */
+.admin-destination-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.admin-edit-destination-btn,
+.admin-delete-destination-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 11px;
+  border: none;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+  white-space: nowrap;
+}
+
+.admin-edit-destination-btn {
+  background: #edf4ee;
+  color: #28613f;
+}
+
+.admin-edit-destination-btn:hover {
+  background: #dcebdd;
+}
+
+.admin-delete-destination-btn {
+  background: #fff0f0;
+  color: #b63838;
+}
+
+.admin-delete-destination-btn:hover {
+  background: #ffdddd;
+}
+
+@media (max-width: 600px) {
+  .admin-destination-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+/* Edit and Delete action buttons */
+.admin-destination-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.admin-edit-destination-btn,
+.admin-delete-destination-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 11px;
+  border: none;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+  white-space: nowrap;
+}
+
+.admin-edit-destination-btn {
+  background: #edf4ee;
+  color: #28613f;
+}
+
+.admin-edit-destination-btn:hover {
+  background: #dcebdd;
+}
+
+.admin-delete-destination-btn {
+  background: #fff0f0;
+  color: #b63838;
+}
+
+.admin-delete-destination-btn:hover {
+  background: #ffdddd;
+}
+
+@media (max-width: 600px) {
+  .admin-destination-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

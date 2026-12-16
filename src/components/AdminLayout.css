@@ -1,0 +1,60 @@
+
+/* =====================================
+   ADMIN LAYOUT
+===================================== */
+
+.admin-layout {
+  min-height: 100vh;
+  width: 100%;
+  background: #f8f5f1;
+}
+
+/* MAIN CONTENT */
+
+.admin-layout-content {
+  margin-left: 250px;
+  min-height: 100vh;
+  width: calc(100% - 250px);
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .admin-layout-content {
+    margin-left: 210px;
+    width: calc(100% - 210px);
+  }
+}
+
+@media (max-width: 520px) {
+  .admin-sidebar {
+    width: 70px;
+    min-width: 70px;
+    padding: 22px 8px;
+  }
+
+  .admin-sidebar-logo {
+    justify-content: center;
+    padding: 0 0 30px;
+  }
+
+  .admin-sidebar-logo h2,
+  .admin-sidebar-label,
+  .admin-sidebar-link span,
+  .admin-sidebar-logout span {
+    display: none;
+  }
+
+  .admin-sidebar-link,
+  .admin-sidebar-logout {
+    justify-content: center;
+    padding: 13px 8px;
+  }
+
+  .admin-layout-content {
+    margin-left: 70px;
+    width: calc(100% - 70px);
+  }
+}

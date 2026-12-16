@@ -1,0 +1,42 @@
+
+/* =====================================
+   GLOBAL RESET
+===================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f7f5;
+  color: #24352b;
+}
+
+/* REMOVE DEFAULT VITE ROOT RESTRICTIONS */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* REMOVE UNWANTED BUTTON STYLING */
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}

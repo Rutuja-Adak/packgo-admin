@@ -1,0 +1,628 @@
+
+/* =================================
+   ADMIN FLIGHTS PAGE
+================================= */
+
+.admin-flights-page {
+  min-height: 100vh;
+  padding: 35px 24px 60px;
+  background: #f7f8fa;
+  color: #17241e;
+}
+
+.admin-flights-container {
+  max-width: 1450px;
+  margin: 0 auto;
+}
+
+/* Back Link */
+
+.admin-flights-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 28px;
+  color: #64748b;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.admin-flights-back:hover {
+  color: #075b43;
+}
+
+/* Header */
+
+.admin-flights-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.admin-flights-eyebrow {
+  color: #075b43;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.admin-flights-header h1 {
+  margin: 9px 0;
+  font-size: 32px;
+  font-weight: 800;
+  color: #17241e;
+}
+
+.admin-flights-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.admin-flight-add-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 20px;
+  background: #075b43;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.admin-flight-add-btn:hover {
+  background: #064632;
+  transform: translateY(-2px);
+}
+
+/* Messages */
+
+.admin-flight-message {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 16px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.admin-flight-message.success {
+  background: #e9f8ef;
+  color: #187344;
+}
+
+.admin-flight-message.error {
+  background: #fff0f0;
+  color: #c03939;
+}
+
+.admin-flight-message button {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  border: none;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+/* Statistics */
+
+.admin-flight-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.admin-flight-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 23px;
+  background: white;
+  border: 1px solid #e8ebef;
+  border-radius: 15px;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.03);
+}
+
+.admin-flight-stat-icon {
+  width: 49px;
+  height: 49px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eaf3ef;
+  color: #075b43;
+  border-radius: 12px;
+}
+
+.admin-flight-stat-icon.active {
+  background: #e8f8ee;
+  color: #16834a;
+}
+
+.admin-flight-stat-icon.inactive {
+  background: #fff0f0;
+  color: #d34a4a;
+}
+
+.admin-flight-stat-card span {
+  display: block;
+  margin-bottom: 5px;
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.admin-flight-stat-card h2 {
+  margin: 0;
+  color: #17241e;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+/* Form */
+
+.admin-flight-form-card {
+  margin-bottom: 28px;
+  padding: 27px;
+  background: white;
+  border: 1px solid #e8ebef;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+}
+
+.admin-flight-form-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 25px;
+}
+
+.admin-flight-form-heading h2 {
+  margin: 0 0 7px;
+  font-size: 21px;
+}
+
+.admin-flight-form-heading p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.admin-flight-close-btn {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 9px;
+  background: #f1f5f9;
+  color: #475569;
+  cursor: pointer;
+}
+
+.admin-flight-close-btn:hover {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.admin-flight-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 19px;
+}
+
+.admin-flight-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.admin-flight-form-group label {
+  color: #334155;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.admin-flight-form-group input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border: 1px solid #dfe5e9;
+  border-radius: 9px;
+  outline: none;
+  background: white;
+  color: #17241e;
+  font-size: 14px;
+  font-family: inherit;
+  transition: 0.2s ease;
+}
+
+.admin-flight-form-group input:focus {
+  border-color: #075b43;
+  box-shadow: 0 0 0 3px rgba(7, 91, 67, 0.08);
+}
+
+.admin-flight-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 22px;
+  color: #475569;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-flight-checkbox input {
+  width: 17px;
+  height: 17px;
+  accent-color: #075b43;
+}
+
+.admin-flight-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 27px;
+}
+
+.admin-flight-cancel-btn,
+.admin-flight-save-btn {
+  padding: 12px 22px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.admin-flight-cancel-btn {
+  background: white;
+  border: 1px solid #dfe5e9;
+  color: #475569;
+}
+
+.admin-flight-save-btn {
+  background: #075b43;
+  border: 1px solid #075b43;
+  color: white;
+}
+
+.admin-flight-save-btn:hover {
+  background: #064632;
+}
+
+.admin-flight-save-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Flight Table */
+
+.admin-flight-table-card {
+  padding: 25px;
+  background: white;
+  border: 1px solid #e8ebef;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+}
+
+.admin-flight-table-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.admin-flight-table-heading h2 {
+  margin: 0 0 6px;
+  font-size: 20px;
+}
+
+.admin-flight-table-heading p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.admin-flight-refresh-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background: white;
+  border: 1px solid #dfe5e9;
+  border-radius: 8px;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.admin-flight-refresh-btn:hover {
+  color: #075b43;
+  border-color: #075b43;
+}
+
+.admin-flight-search {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  max-width: 440px;
+  padding: 12px 14px;
+  margin-bottom: 22px;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  color: #94a3b8;
+}
+
+.admin-flight-search:focus-within {
+  border-color: #075b43;
+}
+
+.admin-flight-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #17241e;
+  font-size: 13px;
+}
+
+.admin-flight-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.admin-flight-table {
+  width: 100%;
+  min-width: 1100px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.admin-flight-table th {
+  padding: 15px 12px;
+  background: #f8faf9;
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.admin-flight-table td {
+  padding: 16px 12px;
+  border-bottom: 1px solid #edf0f2;
+  color: #475569;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.admin-flight-table tbody tr:hover {
+  background: #fbfdfc;
+}
+
+.admin-flight-airline {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.admin-flight-icon {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+  background: #eaf3ef;
+  color: #075b43;
+}
+
+.admin-flight-airline strong {
+  display: block;
+  color: #17241e;
+  font-size: 12px;
+}
+
+.admin-flight-airline span {
+  display: block;
+  margin-top: 4px;
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.admin-flight-route-arrow {
+  color: #075b43;
+  font-weight: 800;
+}
+
+.admin-flight-table td svg {
+  vertical-align: middle;
+  margin-right: 5px;
+}
+
+.admin-flight-table td strong {
+  color: #17241e;
+}
+
+.admin-flight-status {
+  display: inline-flex;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.admin-flight-status.active {
+  background: #e8f8ee;
+  color: #16834a;
+}
+
+.admin-flight-status.inactive {
+  background: #fff0f0;
+  color: #c03939;
+}
+
+/* Action Buttons */
+
+.admin-flight-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.admin-flight-actions button {
+  width: 33px;
+  height: 33px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.admin-flight-edit-btn {
+  background: #edf4ff;
+  color: #3474c8;
+}
+
+.admin-flight-edit-btn:hover {
+  background: #dceaff;
+}
+
+.admin-flight-toggle-btn {
+  background: #fff6e8;
+  color: #bd7a16;
+}
+
+.admin-flight-toggle-btn:hover {
+  background: #ffedcc;
+}
+
+.admin-flight-delete-btn {
+  background: #fff0f0;
+  color: #d34444;
+}
+
+.admin-flight-delete-btn:hover {
+  background: #ffe0e0;
+}
+
+/* Empty State */
+
+.admin-flight-empty {
+  min-height: 210px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #94a3b8;
+  text-align: center;
+}
+
+.admin-flight-empty h3 {
+  margin: 0;
+  color: #17241e;
+  font-size: 18px;
+}
+
+.admin-flight-empty p {
+  margin: 0;
+  font-size: 13px;
+}
+
+.admin-flight-table-footer {
+  padding-top: 18px;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.spinning {
+  animation: adminFlightSpin 1s linear infinite;
+}
+
+@keyframes adminFlightSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .admin-flight-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .admin-flights-page {
+    padding: 22px 14px 40px;
+  }
+
+  .admin-flights-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .admin-flights-header h1 {
+    font-size: 27px;
+  }
+
+  .admin-flight-add-btn {
+    width: 100%;
+  }
+
+  .admin-flight-stats {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .admin-flight-form-card,
+  .admin-flight-table-card {
+    padding: 17px;
+  }
+
+  .admin-flight-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-flight-table-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .admin-flight-search {
+    max-width: none;
+  }
+
+  .admin-flight-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .admin-flight-cancel-btn,
+  .admin-flight-save-btn {
+    width: 100%;
+  }
+}
