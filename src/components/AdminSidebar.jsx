@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 import "./AdminSidebar.css";
 
-const AdminSidebar = () => {
+const AdminSidebar = ({ onNavigate }) => {
   const { logout } = useAuth();
   const navigate = useNavigate();
 
@@ -48,6 +48,7 @@ const AdminSidebar = () => {
             <NavLink
               key={item.path}
               to={item.path}
+              onClick={onNavigate}
               end={item.path === "/admin"}
               className={({ isActive }) =>
                 `admin-sidebar-link ${isActive ? "active" : ""}`
@@ -67,6 +68,7 @@ const AdminSidebar = () => {
           onClick={handleLogout}
         >
           <LogOut size={19} />
+          
           <span>Logout</span>
         </button>
       </div>
