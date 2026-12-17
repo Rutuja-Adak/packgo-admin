@@ -71,7 +71,7 @@ const AdminHotels = () => {
 
   const fetchDestinations = async () => {
     try {
-      const response = await api.get("/destinations");
+      const response = await api.get("/destinations?page=1&limit=100");
 
       setDestinations(response.data.destinations || []);
     } catch (err) {
